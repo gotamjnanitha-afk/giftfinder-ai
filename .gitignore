@@ -1,0 +1,17 @@
+
+
+frontend/node_modules/
+frontend/dist/
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/giftfinder.db
+
+# Additional protection
+**/.env
+**/venv/
+**/__pycache__/
+**/node_modules/
+**/dist/
+*.pyc
+*.db
